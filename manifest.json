@@ -1,0 +1,17 @@
+{
+  "ingredients": [],
+  "assertions": [
+    {
+      "label": "description",
+      "data": {
+        "description": "Original Donald Trump WAV recording of speech given at rally in 2024"
+      }
+    },
+    {
+      "label": "dc:title",
+      "data": {
+        "title": "Rally Speech"
+      }
+    }
+  ]
+}
